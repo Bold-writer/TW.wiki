@@ -1,3 +1,13 @@
+# Table of Contents
+1. [Introduction](#Introduction )
+2. [Preface](#Preface)
+3. [Create an Account](#Create-an-Account)
+4. [Browse Products](#Browse-Products)
+5. [Review Your Cart](#Review-Your-Cart)
+6. [Place Your Order](#Place-Your-Order)
+7. [Receive Your Product](#Receive-Your-Product)
+8. [Conclusion](#Conclusion)
+
 # Introduction 
 Flipkart is one of India's leading e-commerce platforms, founded in 2007 by Sachin and Binny Bansal. Originally an online bookstore, it now offers a vast range of products, including electronics and fashion. The platform is known for exclusive sales events like "Big Billion Days" and features like Flipkart Plus, which enhances customer loyalty. It operates as a marketplace, allowing third-party sellers to list products, and utilizes advanced technologies for personalized user experiences. Flipkart's acquisition by Walmart in 2018 has further strengthened its market position. It has significantly influenced the Indian e-commerce landscape by promoting digital payments and altering consumer shopping habits.
 
@@ -46,15 +56,7 @@ Happy Shopping!
 # Conclusion
 
 
-# Table of Contents
-1. [Introduction](#Introduction )
-2. [Preface](#Preface)
-3. [Create an Account](#Create-an-Account)
-4. [Browse Products](#Browse-Products)
-5. [Review Your Cart](#Review-Your-Cart)
-6. [Place Your Order](#Place-Your-Order)
-7. [Receive Your Product](#Receive-Your-Product)
-8. [Conclusion](#Conclusion)
+
 
 
 # Step 1 : Create an Account
