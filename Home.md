@@ -53,11 +53,6 @@ Happy Shopping!
 # Step 7: Receive Your Product
 ## 1. Delivery
 ### 2. Unboxing and Inspection
-# Conclusion
-
-
-
-
 
 # Step 1 : Create an Account
 ## 1. Visit the Flipkart Website or App
